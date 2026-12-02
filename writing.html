@@ -51,7 +51,27 @@
                 <p id="writing-subtitle">Articles and posts on research, technology, and entrepreneurship</p>
             </div>
 
-            <!-- ── POST 8 — Latest ── -->
+                        <!-- ── POST 9 — Latest ── -->
+            <article class="post-card">
+                <div class="post-meta">
+                    <span class="post-date" id="post9-date">2 December 2026</span>
+                    <span class="post-badge" id="post9-badge">Cryptography · AI</span>
+                </div>
+                <div class="post-title" id="post9-title">Cryptography Still Holds. What Are We Waiting For?</div>
+                <div class="post-excerpt" id="post9-excerpt">This week plenty of headlines declared cryptography dead, but announcing its end is far easier than proving it. What a real RSA break would mean for software updates, banking sites, and digital signatures, what Anthropic's November 30 papers actually found about the lattices behind ML-KEM and ML-DSA, and why the time we still have is for migrating, not waiting.</div>
+                <div class="post-links" style="display:flex; gap:1.25rem; flex-wrap:wrap;">
+                    <a href="https://www.linkedin.com/pulse/la-crittografia-regge-noi-che-aspettiamo-cryptography-pettorru-caqmf/" target="_blank" rel="noopener noreferrer" class="post-link" id="post9-link">
+                        Read on LinkedIn
+                        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H6M10 2V6"/></svg>
+                    </a>
+                    <a href="https://giovannipettorru.substack.com/p/la-crittografia-regge-noi-che-aspettiamo?r=4mdwgs" target="_blank" rel="noopener noreferrer" class="post-link" id="post9-link-sub">
+                        Read on Substack
+                        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H6M10 2V6"/></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- ── POST 8 ── -->
             <article class="post-card">
                 <div class="post-meta">
                     <span class="post-date" id="post8-date">24 November 2026</span>
@@ -190,6 +210,13 @@
                 title: 'Writing',
                 subtitle: 'Articles and posts on research, technology, and entrepreneurship',
 
+                post9Date:    '2 December 2026',
+                post9Badge:   'Cryptography · AI',
+                post9Title:   'Cryptography Still Holds. What Are We Waiting For?',
+                post9Excerpt: 'This week plenty of headlines declared cryptography dead, but announcing its end is far easier than proving it. What a real RSA break would mean for software updates, banking sites, and digital signatures, what Anthropic\'s November 30 papers actually found about the lattices behind ML-KEM and ML-DSA, and why the time we still have is for migrating, not waiting.',
+                post9Link:    'Read on LinkedIn',
+                post9LinkSub: 'Read on Substack',
+
                 post8Date:    '24 November 2026',
                 post8Badge:   'Communication · Public Speaking',
                 post8Title:   'Why Being Right Means Little If Nobody Follows You',
@@ -243,6 +270,13 @@
                 title: 'Articoli',
                 subtitle: 'Articoli e post su ricerca, tecnologia e imprenditorialità',
 
+                post9Date:    '2 dicembre 2026',
+                post9Badge:   'Crittografia · AI',
+                post9Title:   'La crittografia regge. Noi che aspettiamo?',
+                post9Excerpt: 'Questa settimana molti titoli hanno dichiarato morta la crittografia, ma annunciarne la fine resta molto più semplice che dimostrarla. Cosa comporterebbe davvero una violazione di RSA per aggiornamenti software, siti bancari e firme digitali, cosa hanno scoperto i quattro studi pubblicati da Anthropic il 30 novembre sui reticoli alla base di ML-KEM e ML-DSA, e perché il tempo che abbiamo serve a migrare, non ad aspettare.',
+                post9Link:    'Leggi su LinkedIn',
+                post9LinkSub: 'Leggi su Substack',
+
                 post8Date:    '24 novembre 2026',
                 post8Badge:   'Comunicazione · Public Speaking',
                 post8Title:   'Perché non basta avere ragione se nessuno ti segue',
@@ -295,6 +329,13 @@
                 navHome: 'Accueil', navPub: 'Publications', navProj: 'Projets', navTalks: 'Prix & Talks', navWriting: 'Articles',
                 title: 'Articles',
                 subtitle: 'Articles et posts sur la recherche, la technologie et l\'entrepreneuriat',
+
+                post9Date:    '2 décembre 2026',
+                post9Badge:   'Cryptographie · IA',
+                post9Title:   'La cryptographie tient bon. Et nous, qu\'attendons-nous ?',
+                post9Excerpt: 'Cette semaine, de nombreux titres ont déclaré la cryptographie morte, mais annoncer sa fin reste bien plus simple que de la démontrer. Ce qu\'entraînerait vraiment une attaque pratique contre RSA pour les mises à jour logicielles, les sites bancaires et les signatures numériques, ce qu\'ont réellement découvert les quatre articles publiés par Anthropic le 30 novembre sur les réseaux euclidiens qui sous-tendent ML-KEM et ML-DSA, et pourquoi le temps qu\'il nous reste doit servir à migrer, pas à attendre.',
+                post9Link:    'Lire sur LinkedIn',
+                post9LinkSub: 'Lire sur Substack',
 
                 post8Date:    '24 novembre 2026',
                 post8Badge:   'Communication · Prise de parole',
@@ -354,6 +395,13 @@
         document.getElementById('nav-writing').innerText      = t.navWriting;
         document.getElementById('writing-title').innerText    = t.title;
         document.getElementById('writing-subtitle').innerText = t.subtitle;
+
+        document.getElementById('post9-date').innerText    = t.post9Date;
+        document.getElementById('post9-badge').innerText   = t.post9Badge;
+        document.getElementById('post9-title').innerText   = t.post9Title;
+        document.getElementById('post9-excerpt').innerText = t.post9Excerpt;
+        document.getElementById('post9-link').childNodes[0].textContent     = t.post9Link + ' ';
+        document.getElementById('post9-link-sub').childNodes[0].textContent = t.post9LinkSub + ' ';
 
         document.getElementById('post8-date').innerText    = t.post8Date;
         document.getElementById('post8-badge').innerText   = t.post8Badge;
